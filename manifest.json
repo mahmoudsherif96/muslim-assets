@@ -998,6 +998,21 @@
    "license_url": "",
    "credit": "نغمة تنبيه — Internet Archive",
    "transcript_ar": "صلي على محمد"
+  },
+  {
+   "id": "salawat_eg03_hanirifai",
+   "type": "salawat",
+   "name_ar": "اللهم صل وسلم على نبينا محمد — القارئ هاني الرفاعي",
+   "file": "salawat2/salawat_eg03_hanirifai.mp3",
+   "duration_sec": 23.79,
+   "size_bytes": 381934,
+   "bitrate_kbps": 128,
+   "source": "https://archive.org/details/100-.-salawat-repeated-100-times-1",
+   "source_file": "الصلاة على النبي - مكررة 100 مرة.mp3",
+   "license": "غير محدد على المصدر",
+   "license_url": "",
+   "credit": "Internet Archive",
+   "transcript_ar": "محمد. اللهم صل وسلم على نبينا محمد. اللهم صل وسلم على نبينا محمد. تقال عشر مرات."
   }
  ]
 }
