@@ -3,7 +3,7 @@
  "version": "1.0",
  "generated": "2026-12-20",
  "language": "ar",
- "notes_ar": "كل الملفات mp3. الترخيص لكل ملف مذكور في license. ملفات الأذان ١-٥ وملف دعاء الأذان من مجموعة Adhan Notifications على Internet Archive بترخيص Public Domain Mark 1.0. ملفات الأذكار من تسجيل كتاب حصن المسلم (قراءة حمد الدريهم) المنشور على Internet Archive بترخيص Public Domain Mark 1.0. ملفا الأذان ٨ و٩ من Wikimedia Commons بترخيص Public domain و CC0. النسخ القصيرة (short_file) مقتطعة أول ٢٥ ثانية من الأذان الكامل بنهاية متلاشية، وهي مشتقة من نفس الملف.\n\nتنبيه: اتشالوا من الحزمة بعد مراجعة الكلام — ٥ تسجيلات صلاة على النبي مش متحققين (زفة عرس، نشيد سلام، أو تفريغ فاضي). المتبقي في salawat وsalawat2 متحقق كلامه بالتفريغ.",
+ "notes_ar": "كل الملفات mp3. الترخيص لكل ملف مذكور في license. ملفات الأذان ١-٥ وملف دعاء الأذان من مجموعة Adhan Notifications على Internet Archive بترخيص Public Domain Mark 1.0. ملفات الأذكار من تسجيل كتاب حصن المسلم (قراءة حمد الدريهم) المنشور على Internet Archive بترخيص Public Domain Mark 1.0. ملفا الأذان ٨ و٩ من Wikimedia Commons بترخيص Public domain و CC0. النسخ القصيرة (short_file) مقتطعة أول ٢٥ ثانية من الأذان الكامل بنهاية متلاشية، وهي مشتقة من نفس الملف.",
  "files": [
   {
    "id": "adhan_01",
@@ -953,6 +953,51 @@
    "license": "Public Domain Mark 1.0",
    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
    "credit": "Internet Archive"
+  },
+  {
+   "id": "salawat_07_repeat100",
+   "type": "salawat",
+   "name_ar": "صلاة على النبي (تسجيل مكرر)",
+   "file": "salawat2/salawat_07_repeat100.mp3",
+   "duration_sec": 60.0,
+   "size_bytes": 961035,
+   "bitrate_kbps": 128,
+   "source": "https://archive.org/details/100-.-salawat-repeated-100-times-1",
+   "source_file": "الصلاة على النبي - مكررة 100 مرة.mp3",
+   "license": "غير محدد على المصدر",
+   "license_url": "",
+   "credit": "Internet Archive",
+   "transcript_ar": "اللهم صل وسلم على نبينا محمد (مكررة)"
+  },
+  {
+   "id": "prompt_ring_01",
+   "type": "salawat_prompt",
+   "name_ar": "نغمة «صلي على محمد» (نسخة ١)",
+   "file": "salawat2/prompt_ring_01.mp3",
+   "duration_sec": 4.55,
+   "size_bytes": 187179,
+   "bitrate_kbps": 329,
+   "source": "https://archive.org/details/20260404_20260404_0336",
+   "source_file": "نغمة  صلي على محمد ﷺ.mp3",
+   "license": "غير محدد على المصدر",
+   "license_url": "",
+   "credit": "نغمة تنبيه — Internet Archive",
+   "transcript_ar": "صلي على محمد"
+  },
+  {
+   "id": "prompt_ring_02",
+   "type": "salawat_prompt",
+   "name_ar": "نغمة «صلي على محمد» (نسخة ٢)",
+   "file": "salawat2/prompt_ring_02.mp3",
+   "duration_sec": 4.5,
+   "size_bytes": 73279,
+   "bitrate_kbps": 130,
+   "source": "https://archive.org/details/100-.-salawat-repeated-100-times-1",
+   "source_file": "نغمة  صلي على محمد ﷺ.mp3",
+   "license": "غير محدد على المصدر",
+   "license_url": "",
+   "credit": "نغمة تنبيه — Internet Archive",
+   "transcript_ar": "صلي على محمد"
   }
  ]
 }
